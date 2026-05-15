@@ -3,7 +3,57 @@
 **Runtime**: Java 17+ | **Database**: Apache Derby (Embedded) | **Build**: Manual / javac
 
 ---
+## Objective
 
+The goal of this mini project is to build a complete JDBC-based database application using Apache Derby that demonstrates:
+
+- Explicit transaction management
+- Proper database design
+- ACID property handling
+- Error recovery using rollback/savepoints
+- JDBC performance benchmarking
+- Clean layered architecture
+
+The system also compares different JDBC execution strategies and generates a structured performance report.
+
+---
+
+## Problem Statement
+
+Develop a console-based **Library Loan Management System** where users can:
+
+- Register library members
+- Add/manage books
+- Issue and return books
+- Track active loans
+- Benchmark JDBC database operations
+
+The application must simulate real-world database operations while ensuring:
+
+- Data consistency
+- Transaction safety
+- Proper rollback handling
+- Efficient JDBC usage
+- Performance measurement
+
+---
+
+## Core Idea of the Project
+
+This project is not just a CRUD application.
+
+It mainly focuses on the following concepts:
+
+| Area | Purpose |
+|---|---|
+| JDBC Connectivity | Connecting Java with Derby DB |
+| Transaction Management | Commit, rollback, savepoints |
+| ACID Properties | Data integrity during failures |
+| Prepared Statements | Secure and optimized queries |
+| Benchmarking | Measuring JDBC performance |
+| Database Optimization | Indexing and query efficiency |
+
+---
 ## Project Structure
 
 ```
